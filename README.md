@@ -17,7 +17,7 @@ I am transitioning into IT from a customer service background, with a lifelong i
 
 ### 🖥️ Troubleshooting & Hardware Diagnostics
 *   **[IT Troubleshooting Knowledge Base](https://github.com/DavidDanielz/IT-Troubleshooting-Knowledge-Base.git)**
-       *   *Built a documented knowledge base of common help desk problems — including a locked-out Active Directory account, a DNS/no-internet issue, and a slow-booting PC with a failing hard drive — by reproducing each problem in a lab, measuring the before/after, fixing it, and writing it up twice: once for technicians and once in plain English for the user.*
+       *   *Built a documented knowledge base of common help desk problems, including a locked-out Active Directory account, a DNS/no-internet issue, and a slow-booting PC with a failing hard drive. I reproduced each problem in a lab, measured the before/after, fixed it, and wrote it up twice: once for technicians and once in plain English for the user.*
 
 ---
 
