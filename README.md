@@ -15,9 +15,9 @@ I am transitioning into IT from a customer service background, with a lifelong i
 *   **[Active Directory Deployment & Administration in Azure](https://github.com/DavidDanielz/configure-ad.git)**
     *   *Provisioned a Domain Controller in Azure, automated bulk user creation with PowerShell, and enforced Group Policy (GPOs).*
 
-### 🖥️ Hardware Diagnostics & Repair
+### 🖥️ Troubleshooting & Hardware Diagnostics
 *   **[IT Troubleshooting Knowledge Base](https://github.com/DavidDanielz/IT-Troubleshooting-Knowledge-Base.git)**
-       *   *Diagnosed a slow-booting PC, replaced the failing mechanical hard drive with an SSD, verified the fix with before-and-after boot timings, and documented the repair as a user-facing help desk ticket.*
+       *   *Built a documented knowledge base of common help desk problems — including a locked-out Active Directory account, a DNS/no-internet issue, and a slow-booting PC with a failing hard drive — by reproducing each problem in a lab, measuring the before/after, fixing it, and writing it up twice: once for technicians and once in plain English for the user.*
 
 ---
 
