@@ -15,9 +15,9 @@ I am transitioning into IT from a customer service background, with a lifelong i
 *   **[Active Directory Deployment & Administration in Azure](https://github.com/DavidDanielz/configure-ad.git)**
     *   *Provisioned a Domain Controller in Azure, automated bulk user creation with PowerShell, and enforced Group Policy (GPOs).*
 
-### ☁️ Cloud & Networking
-*   **[Network Security Groups (NSGs) and Inspecting Network Protocols](https://github.com/DavidDanielz/azure-network-protocols.git)**
-    *   *Configured NSG firewall rules to allow/deny traffic and inspected packets.*
+### 🖥️ Hardware Diagnostics & Repair
+*   **[Slow Computer Triage: Diagnose, Upgrade, and Document](https://github.com/DavidDanielz/IT-Troubleshooting-Knowledge-Base.git)**
+       *   *Diagnosed a slow-booting PC, replaced the failing mechanical hard drive with an SSD, verified the fix with before-and-after boot timings, and documented the repair as a user-facing help desk ticket.*
 
 ---
 
