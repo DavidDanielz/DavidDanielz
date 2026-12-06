@@ -9,7 +9,7 @@ I am transitioning into IT from a customer service background, with a lifelong i
 
 ### 🎫 IT Support & Help Desk
 *   **[osTicket: Help Desk Deployment & Administration](https://github.com/DavidDanielz/osticket-prereqs.git)**
-    *   *Deployed a full web stack (IIS, PHP, MySQL) on Windows Server, configured support teams, SLAs, and managed the complete ticket lifecycle from creation to resolution.*
+    *   *Deployed a full web stack (IIS, PHP, MySQL) on Windows 11 Pro, configured support teams, SLAs, and managed the complete ticket lifecycle from creation to resolution.*
 
 ### 🔐 Identity & Access Management (IAM)
 *   **[Active Directory Deployment & Administration in Azure](https://github.com/DavidDanielz/configure-ad.git)**
