@@ -16,7 +16,7 @@ I am transitioning into IT from a customer service background, with a lifelong i
     *   *Provisioned a Domain Controller in Azure, automated bulk user creation with PowerShell, and enforced Group Policy (GPOs).*
 
 ### 🖥️ Hardware Diagnostics & Repair
-*   **[IT-Troubleshooting-Knowledge-Base](https://github.com/DavidDanielz/IT-Troubleshooting-Knowledge-Base.git)**
+*   **[IT Troubleshooting Knowledge Base](https://github.com/DavidDanielz/IT-Troubleshooting-Knowledge-Base.git)**
        *   *Diagnosed a slow-booting PC, replaced the failing mechanical hard drive with an SSD, verified the fix with before-and-after boot timings, and documented the repair as a user-facing help desk ticket.*
 
 ---
