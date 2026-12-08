@@ -1,8 +1,8 @@
 <h1 align="center">Hi 👋, I'm David</h1>
-<h3 align="center">Aspiring IT Support Professional | Customer Service Background</h3>
+<h3 align="center">IT Support | Help Desk | Customer Service Background</h3>
 
 <p align="center">
-I am transitioning into IT from a customer service background, with a lifelong interest in solving technical problems. I build hands-on labs in Azure, Active Directory, and osTicket to fully understand how IT infrastructure and identity management work together to support end-users.
+I bring years of customer service experience to IT support. I've built hands-on labs in Azure, Active Directory, and osTicket, and I keep practicing how to solve user problems, manage accounts, and handle support tickets.
 </p>
 
 ---
