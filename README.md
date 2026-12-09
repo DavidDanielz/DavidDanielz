@@ -98,7 +98,7 @@ I've always enjoyed figuring out how things work and solving problems. I built t
   <tr>
     <td width="150" align="center">
       <a href="ENTRA_PROJECT_URL">
-        <<img src="https://raw.githubusercontent.com/microsoft/entra-id/main/docs/images/entra-id-logo.png" width="130" alt="Microsoft Entra ID"/>
+        <img src="https://raw.githubusercontent.com/microsoft/entra-id/main/docs/images/entra-id-logo.png" width="130" alt="Microsoft Entra ID"/>
       </a>
     </td>
     <td>
