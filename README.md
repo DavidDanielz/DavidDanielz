@@ -106,7 +106,7 @@ I've always enjoyed figuring out how things work and solving problems. I built t
         <img src="https://img.shields.io/badge/MFA-0078D4?style=flat-square"/>
         <img src="https://img.shields.io/badge/Audit_Logs-003366?style=flat-square"/>
       </p>
-      <a href="ENTRA_PROJECT_URL">
+      <img src="https://img.shields.io/badge/Microsoft-Entra_ID-0078D4?style=for-the-badge&labelColor=003366" width="130" alt="Microsoft Entra ID"/>
         <strong>View Project →</strong>
       </a>
     </td>
