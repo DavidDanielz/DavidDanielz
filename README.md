@@ -1,4 +1,3 @@
-
 <h1 align="center">Hi 👋, I'm David Peralta</h1>
 
 <h3 align="center">
@@ -83,10 +82,11 @@ I've always enjoyed figuring out how things work and solving problems. I built t
     </td>
   </tr>
 
-
   <tr>
     <td width="150" align="center">
-      <img src="https://img.shields.io/badge/Microsoft-Entra_ID-0078D4?style=for-the-badge&labelColor=003366" width="130" alt="Microsoft Entra ID"/>
+      <img src="https://raw.githubusercontent.com/DamoBird365/microsoft-cloud-icons/master/icons/entra/entra-id.svg" width="130" alt="Microsoft Entra ID"/>
+      <br/>
+      <strong>Microsoft Entra ID</strong>
     </td>
     <td>
       <h3>Microsoft Entra ID — User Support & Identity Management</h3>
