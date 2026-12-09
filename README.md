@@ -174,7 +174,7 @@ My background in customer service has taught me how to communicate clearly, stay
 
 What drew me to IT was the combination of problem-solving, technology, and helping people. I particularly enjoy troubleshooting technical issues, learning how systems work, and exploring identity and access management.
 
-I'm currently seeking opportunities in Help Desk, IT Support, and Identity & Access Management where I can contribute, continue learning, and grow professionally.
+I'm looking for my first role in Help Desk or IT Support. I learn by building labs, breaking things, and fixing them.
 
 ---
 
