@@ -83,9 +83,10 @@ I've always enjoyed figuring out how things work and solving problems. I built t
     </td>
   </tr>
 
+
   <tr>
     <td width="150" align="center">
-      <img src="https://raw.githubusercontent.com/MicrosoftDocs/entra-docs/main/docs/fundamentals/media/new-name/microsoft-entra-id-icon.png" width="130" alt="Microsoft Entra ID"/>
+      <img src="https://img.shields.io/badge/Microsoft-Entra_ID-0078D4?style=for-the-badge&labelColor=003366" width="130" alt="Microsoft Entra ID"/>
     </td>
     <td>
       <h3>Microsoft Entra ID — User Support & Identity Management</h3>
@@ -106,8 +107,7 @@ I've always enjoyed figuring out how things work and solving problems. I built t
         <img src="https://img.shields.io/badge/MFA-0078D4?style=flat-square"/>
         <img src="https://img.shields.io/badge/Audit_Logs-003366?style=flat-square"/>
       </p>
-      <img src="https://img.shields.io/badge/Microsoft-Entra_ID-0078D4?style=for-the-badge&labelColor=003366" width="130" alt="Microsoft Entra ID"/>
-      
+      <a href="https://github.com/DavidDanielz/Entra-ID-User-Support-Lab">
         <strong>View Project →</strong>
       </a>
     </td>
