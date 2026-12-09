@@ -26,7 +26,7 @@ I've always enjoyed figuring out how things work and solving problems. I built t
 <table>
   <tr>
     <td width="150" align="center">
-      <a href="https://github.com/DavidDanielz/osticket-prereqs">
+      <a href="https://github.com/DavidDanielz/osTicket-Help-Desk-Deployment-Administration.git">
         <img src="https://i.imgur.com/Clzj7Xs.png" width="130" alt="osTicket"/>
       </a>
     </td>
