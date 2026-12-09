@@ -26,16 +26,10 @@ I've always enjoyed figuring out how things work and solving problems. I built t
 <table>
   <tr>
     <td width="150" align="center">
-      <a href="https://github.com/DavidDanielz/osTicket-Help-Desk-Deployment-Administration.git">
-        <img src="https://i.imgur.com/Clzj7Xs.png" width="130" alt="osTicket"/>
-      </a>
+      <img src="https://i.imgur.com/Clzj7Xs.png" width="130" alt="osTicket"/>
     </td>
     <td>
-      <h3>
-        <a href="https://github.com/DavidDanielz/osticket-prereqs">
-          osTicket — Help Desk Deployment & Administration
-        </a>
-      </h3>
+      <h3>osTicket — Help Desk Deployment & Administration</h3>
       <p>
         Deployed and configured a Help Desk environment in Microsoft Azure. Simulated support incidents from initial intake through escalation and resolution.
       </p>
@@ -61,16 +55,10 @@ I've always enjoyed figuring out how things work and solving problems. I built t
 
   <tr>
     <td width="150" align="center">
-      <a href="https://github.com/DavidDanielz/configure-ad">
-        <img src="https://i.imgur.com/pU5A58S.png" width="130" alt="Active Directory"/>
-      </a>
+      <img src="https://i.imgur.com/pU5A58S.png" width="130" alt="Active Directory"/>
     </td>
     <td>
-      <h3>
-        <a href="https://github.com/DavidDanielz/configure-ad">
-          Active Directory — Deployment & Administration in Azure
-        </a>
-      </h3>
+      <h3>Active Directory — Deployment & Administration in Azure</h3>
       <p>
         Built an Active Directory environment using Windows Server and Windows 11 virtual machines in Microsoft Azure. Practiced routine Help Desk administration, automated user provisioning, and authentication troubleshooting.
       </p>
@@ -97,16 +85,10 @@ I've always enjoyed figuring out how things work and solving problems. I built t
 
   <tr>
     <td width="150" align="center">
-      <a href="ENTRA_PROJECT_URL">
-        <img src="https://raw.githubusercontent.com/microsoft/entra-id/main/docs/images/entra-id-logo.png" width="130" alt="Microsoft Entra ID"/>
-      </a>
+      <img src="https://raw.githubusercontent.com/MicrosoftDocs/entra-docs/main/docs/fundamentals/media/new-name/microsoft-entra-id-icon.png" width="130" alt="Microsoft Entra ID"/>
     </td>
     <td>
-      <h3>
-        <a href="ENTRA_PROJECT_URL">
-          Microsoft Entra ID — User Support & Identity Management
-        </a>
-      </h3>
+      <h3>Microsoft Entra ID — User Support & Identity Management</h3>
       <p>
         Built a cloud identity lab to practice employee onboarding, authentication support, and account recovery. Simulated an MFA recovery incident and investigated an authentication failure using Microsoft Entra sign-in logs.
       </p>
@@ -136,18 +118,18 @@ I've always enjoyed figuring out how things work and solving problems. I built t
 ## 🛠️ Technical Skills
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Active_Directory-003366?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Windows_Server-003366?style=for-the-badge&logo=windows&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Windows_11-0078D4?style=for-the-badge&logo=windows&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PowerShell-003366?style=for-the-badge&logo=powershell&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Windows_Server-003366?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Windows_11-0078D4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/PowerShell-003366?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/osTicket-0078D4?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/DNS-003366?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Networking-0078D4?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/MFA-003366?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/IIS-0078D4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/MySQL-003366?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-003366?style=for-the-badge"/>
 </p>
 
 | Area | Technical Skills |
