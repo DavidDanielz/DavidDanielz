@@ -164,7 +164,7 @@ I've always enjoyed figuring out how things work and solving problems. I built t
 
 ### In Progress
 
-- **CompTIA Security+ (SY0-701)**
+- **CompTIA Security+ (SY0-801)**
   - Currently preparing for the certification exam
 
 ---
