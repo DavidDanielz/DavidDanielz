@@ -59,7 +59,7 @@ I've always enjoyed figuring out how things work and solving problems. I built t
     <td>
       <h3>Active Directory — Deployment & Administration in Azure</h3>
       <p>
-        Built an Active Directory environment using Windows Server and Windows 11 virtual machines in Microsoft Azure. Practiced routine Help Desk administration, automated user provisioning, and authentication troubleshooting.
+        Built an Active Directory environment using Windows Server 2022 and Windows 11 virtual machines in Microsoft Azure. Practiced routine Help Desk administration, automated user provisioning, and authentication troubleshooting.
       </p>
       <strong>Key Skills:</strong>
       <ul>
