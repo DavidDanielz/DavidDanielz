@@ -68,6 +68,7 @@ I've always enjoyed figuring out how things work and solving problems. I built t
         <li>PowerShell bulk user provisioning</li>
         <li>Group Policy and account lockout enforcement</li>
         <li>Authentication troubleshooting using Windows Event Viewer</li>
+        <li>Least-privilege administration using a dedicated Domain Admin account and UAC verification</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square"/>
