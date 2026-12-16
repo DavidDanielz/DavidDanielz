@@ -169,13 +169,17 @@ I've always enjoyed figuring out how things work and solving problems. I built t
 
 ---
 
-## 👨‍💻 A Little About Me
+## 👨‍💻 A Little About Me and my thoughts
 
-My background in customer service has taught me how to communicate clearly, stay calm under pressure, and work through problems until they're resolved.
+Thank you for making it to the end of my portfolio. I've genuinely enjoyed learning what I have so far, and I'm excited to keep going.
+
+My background in customer service has taught me how to communicate clearly, stay calm under pressure, and work through problems until they're resolved. I enjoy learning and growing, and it's part of why I train Jiu-Jitsu (brown belt, Renzo Gracie Academy).
 
 What drew me to IT was the combination of problem-solving, technology, and helping people. I particularly enjoy troubleshooting technical issues, learning how systems work, and exploring identity and access management.
 
-I'm looking for my first role in Help Desk or IT Support. I learn by building labs, breaking things, and fixing them.
+I've built three labs to practice the day-to-day work of a help desk: ticket operations in osTicket, on-prem identity administration in Active Directory, and cloud identity support in Microsoft Entra ID.
+
+I'm looking for my first role in Help Desk or IT Support. I learn by building labs, breaking things, and fixing them. If you have feedback or see something I missed, I'm happy to hear it. I just want to get better. Thank you.
 
 ---
 
