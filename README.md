@@ -28,9 +28,9 @@ I've always enjoyed figuring out how things work and solving problems. I built t
       <img src="https://i.imgur.com/Clzj7Xs.png" width="130" alt="osTicket"/>
     </td>
     <td>
-      <h3>osTicket — Help Desk Deployment & Administration</h3>
+      <h3>Help Desk Deployment & Ticket Lifecycle Simulation</h3>
       <p>
-        Deployed and configured a Help Desk environment in Microsoft Azure. Simulated support incidents from initial intake through escalation and resolution.
+        Deployed osTicket on Azure and ran a full support queue: roles, departments, teams, and SLA plans (Sev-A/B/C); two tickets handled end-to-end with triage, escalation, access-control verification, and resolution.
       </p>
       <strong>Key Skills:</strong>
       <ul>
